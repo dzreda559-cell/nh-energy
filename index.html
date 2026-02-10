@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NH Energy</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+ --main:#ff2a2a;
+ --dark:#0b0b0b;
+ --card:#1a1a1a;
+}
+
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+ font-family:'Cairo',sans-serif;
+}
+
+body{
+ background:var(--dark);
+ color:white;
+ line-height:1.7;
+}
+
+/* NAVBAR */
+nav{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ padding:15px 30px;
+ background:black;
+ position:sticky;
+ top:0;
+ z-index:100;
+}
+
+.logo{
+ display:flex;
+ align-items:center;
+ gap:10px;
+}
+
+.logo img{
+ width:50px;
+ filter:drop-shadow(0 0 10px red);
+}
+
+.logo span{
+ font-size:22px;
+ font-weight:800;
+ color:var(--main);
+}
+
+nav a{
+ color:white;
+ text-decoration:none;
+ margin:0 10px;
+}
+
+nav a:hover{
+ color:var(--main);
+}
+
+/* HERO */
+.hero{
+ text-align:center;
+ padding:90px 20px;
+ background:linear-gradient(180deg,#000,#111);
+}
+
+.hero h1{
+ font-size:46px;
+ color:var(--main);
+}
+
+.hero p{
+ max-width:650px;
+ margin:20px auto;
+ opacity:.9;
+}
+
+.btn{
+ background:var(--main);
+ padding:14px 35px;
+ border:none;
+ border-radius:30px;
+ color:white;
+ font-size:16px;
+ cursor:pointer;
+}
+
+/* PRODUCT IMAGE */
+.product{
+ text-align:center;
+ padding:40px 20px;
+}
+
+.product img{
+ width:260px;
+ border-radius:15px;
+ box-shadow:0 0 40px rgba(255,0,0,.3);
+}
+
+/* SECTIONS */
+.section{
+ padding:70px 20px;
+ text-align:center;
+}
+
+.section h2{
+ color:var(--main);
+ margin-bottom:20px;
+ font-size:30px;
+}
+
+.grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+ gap:20px;
+ max-width:1000px;
+ margin:auto;
+}
+
+.card{
+ background:var(--card);
+ padding:25px;
+ border-radius:15px;
+ transition:.3s;
+}
+
+.card:hover{
+ transform:translateY(-8px);
+ background:#222;
+}
+
+/* POSTER */
+.poster img{
+ width:90%;
+ max-width:500px;
+ border-radius:15px;
+ box-shadow:0 0 30px rgba(255,0,0,.2);
+}
+
+/* CONTACT */
+.contact{
+ max-width:600px;
+ margin:auto;
+ display:grid;
+ gap:15px;
+}
+
+.contact div{
+ background:var(--card);
+ padding:15px;
+ border-radius:10px;
+}
+
+/* FOOTER */
+footer{
+ background:black;
+ text-align:center;
+ padding:25px;
+ opacity:.7;
+}
+
+@media(max-width:600px){
+ .hero h1{font-size:34px;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+<div class="logo">
+<img src="logo.png">
+<span>NH Energy</span>
+</div>
+
+<div>
+<a href="#about">المنتج</a>
+<a href="#benefits">الفوائد</a>
+<a href="#contact">تواصل</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<h1>NH ENERGY</h1>
+
+<p>
+طاقة صحية لأداء أقوى  
+<br>
+Healthy Energy For Maximum Performance
+</p>
+
+<button class="btn">Start Your Power</button>
+</section>
+
+<!-- PRODUCT IMAGE -->
+<section class="product">
+<img src="can.png" alt="">
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+<h2>ما هو NH Energy؟ | What is NH Energy?</h2>
+
+<p>
+مشروب طاقة طبيعي مخصص للطلاب والرياضيين يمنح طاقة مستقرة دون أضرار.  
+<br><br>
+A natural energy drink designed for students and athletes.  
+Provides stable energy without harmful side effects.
+</p>
+</section>
+
+<!-- BENEFITS -->
+<section id="benefits" class="section">
+<h2>فوائد المشروب | Benefits</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>⚡ طاقة طويلة</h3>
+<p>Energy that lasts longer</p>
+</div>
+
+<div class="card">
+<h3>🧠 تركيز أعلى</h3>
+<p>Better focus & mental clarity</p>
+</div>
+
+<div class="card">
+<h3>💪 دعم رياضي</h3>
+<p>Supports athletic performance</p>
+</div>
+
+<div class="card">
+<h3>🌿 طبيعي</h3>
+<p>Natural ingredients</p>
+</div>
+
+</div>
+</section>
+
+<!-- POSTER IMAGE -->
+<section class="section poster">
+<h2>عرض المنتج</h2>
+<img src="poster.png">
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+<h2>تواصل معنا | Contact</h2>
+
+<div class="contact">
+<div>📞 0791515245 / 0792211354</div>
+<div>📸 Instagram: @ur_user_nacer</div>
+<div>✈️ Telegram: @HNFI_lU</div>
+<div>👤 Nacer & Hanifi</div>
+<div>🏫 ثانوية بن تخيسي عبد الله</div>
+</div>
+</section>
+
+<footer>
+© 2026 NH Energy
+</footer>
+
+</body>
+</html>
